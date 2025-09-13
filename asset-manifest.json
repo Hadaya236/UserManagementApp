@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/UserManagementApp/static/css/main.90619d58.css",
+    "main.js": "/UserManagementApp/static/js/main.04115747.js",
+    "static/js/787.83fdf458.chunk.js": "/UserManagementApp/static/js/787.83fdf458.chunk.js",
+    "index.html": "/UserManagementApp/index.html",
+    "main.90619d58.css.map": "/UserManagementApp/static/css/main.90619d58.css.map",
+    "main.04115747.js.map": "/UserManagementApp/static/js/main.04115747.js.map",
+    "787.83fdf458.chunk.js.map": "/UserManagementApp/static/js/787.83fdf458.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.90619d58.css",
+    "static/js/main.04115747.js"
+  ]
+}
